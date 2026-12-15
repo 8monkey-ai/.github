@@ -64,7 +64,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       # shortcut: Bedrock rejects strict tool schemas that use keywords such as `minimum`, and Pi does not retry without them.
-      # Remove this step when ISSUE_URL is fixed.
+      # Remove this step when https://github.com/earendil-works/pi/issues/13175 is fixed.
       - name: Disable strict tool schemas for Bedrock
         run: |
           mkdir -p ~/.pi/agent
